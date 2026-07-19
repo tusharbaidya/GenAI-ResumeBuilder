@@ -1,0 +1,22 @@
+/*
+4 Layer Architecture :-
+
+🔹 UI Layer
+  => Components
+  => Pages
+
+
+🔹 Hook Layer - ye use karte hai for managing state layer and api layer
+  => hook
+
+
+🔹 State Layer - data store
+  => auth.context.jsx
+  => ai.context.jsx
+
+
+🔹 API Layer
+  => service
+    => auth.api.js
+
+*/
